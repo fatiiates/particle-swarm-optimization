@@ -1,3 +1,5 @@
+
+
 - [EN description](#en)  
 - [TR açıklama](#tr)
 - [Paper(Bildiri)](https://www.fatiiates.com/doc/notice_optimization.pdf)
@@ -37,11 +39,13 @@ Pseudo Code of Algorithm
 - c2=0.5
 - numberOfIterations=50
 
+The `functionToOptimize` parameter must be a function that takes two arguments, `x` and `y`.
+
 
  #### Ackley Function
  
 - Function: ![\Large x=f(x,%20y)={-20exp[-0.2\sqrt{0.5(x^2%20+%20y^2)}]-exp[0.5(cos2{\pi}x%20+%20cos2{\pi}y)]%20+%20e%20+%20{20}}](https://latex.codecogs.com/svg.latex?\Large&space;f(x,%20y)={-20exp[-0.2\sqrt{0.5(x^2%20+%20y^2)}]-exp[0.5(cos2{\pi}x%20+%20cos2{\pi}y)]%20+%20e%20+%20{20}}) 
-- Global minimum: ![\Large x=f(0,%200)={0}](https://latex.codecogs.com/svg.latex?\Large&space;f(0,%200)={0})
+- Global minimum: ![\Large x=f(0.5x=f(0,%200)={0}](https://latex.codecogs.com/svg.latex?\Large&space;f(0,%200)={0})
 - Search domain: ![\Large x=-5%20\leq%20x,y%20\leq%205](https://latex.codecogs.com/svg.latex?\Large&space;-5%20\leq%20x,y%20\leq%205)
 
 The obtained values
